@@ -80,6 +80,8 @@ Trained YOLOv8 on four successive dataset versions (12,553 labeled images in the
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logoColor=black)
 ![RAG](https://img.shields.io/badge/RAG_%26_LLMs-6366F1?style=for-the-badge&logoColor=white)
 ![LiteLLM](https://img.shields.io/badge/LiteLLM-111827?style=for-the-badge&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 **Backend**
 
@@ -88,6 +90,7 @@ Trained YOLOv8 on four successive dataset versions (12,553 labeled images in the
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
 **Frontend**
 
@@ -101,8 +104,12 @@ Trained YOLOv8 on four successive dataset versions (12,553 labeled images in the
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
@@ -147,7 +154,7 @@ Out-of-core sorting for datasets larger than RAM in OpenMP, FastFlow and MPI+Ope
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=salimtagemouati&theme=tokyonight&hide_border=true&border_radius=10)](https://git.io/streak-stats)
 
-[![Salim's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=salimtagemouati&theme=tokyo-night&hide_border=true&radius=8)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Salim's contribution chart](https://ghchart.rshah.org/6366F1/salimtagemouati)](https://github.com/salimtagemouati)
 
 </div>
 
