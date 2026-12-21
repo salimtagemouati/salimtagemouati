@@ -1,4 +1,4 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm **Salim Tagemouati**
+# Hi, I'm **Salim Tagemouati**
 
 <div align="center">
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 ```typescript
 const salim = {
@@ -33,13 +33,13 @@ const salim = {
 
 - 📄 Built **[DocuMind](https://github.com/salimtagemouati/documind)**, a document Q&A app that cites the exact page, with hybrid pgvector + full-text retrieval and a retrieval evaluator in CI ([live demo](https://documind-demo-one.vercel.app/demo))
 - 🧮 Wrote **[Ink](https://github.com/salimtagemouati/ink)**, a C++20 Transformer with handwritten autodiff and gradients checked against PyTorch
-- 🔥 Trained a **YOLOv8 wildfire detector** for my capstone, over four dataset iterations, with a React + FastAPI interface
+- 🔥 Trained a **YOLOv8 wildfire detector** for my capstone, over four dataset iterations, with a [React interface](https://github.com/salimtagemouati/firedetection)
 - 🍯 Built **[Dar Lemlih](https://github.com/salimtagemouati/dar-lemlih-apiculture)**, a trilingual (FR/EN/AR) e-commerce platform with Spring Boot, Next.js and Stripe Checkout
 - ✈️ Contributed **Spring Boot modules** to Royal Air Maroc's supplier e-invoicing workflow connected to SAP
 
 ---
 
-## 💼 Experience
+## Experience
 
 <table width="100%">
 <tr>
@@ -69,7 +69,7 @@ Trained YOLOv8 on four successive dataset versions (12,553 labeled images in the
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -117,30 +117,30 @@ Trained YOLOv8 on four successive dataset versions (12,553 labeled images in the
 
 ---
 
-## 🌟 Featured Projects
+## Featured Projects
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/salimtagemouati/documind">📄 DocuMind</a></h3>
+<h3><a href="https://github.com/salimtagemouati/documind">DocuMind</a></h3>
 Document Q&A that cites the exact page. Hybrid retrieval (pgvector + PostgreSQL full-text, fused with RRF), citation checks that abstain on weak evidence, and an evaluator that fails CI when retrieval regresses.<br/><br/>
 <code>FastAPI</code> <code>React</code> <code>pgvector</code> <code>LiteLLM</code> · <a href="https://documind-demo-one.vercel.app/demo">Live demo</a>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/salimtagemouati/ink">🧮 Ink</a></h3>
+<h3><a href="https://github.com/salimtagemouati/ink">Ink</a></h3>
 A C++20 Transformer lab for Apple Silicon: train from scratch, inspect attention, and verify handwritten gradients against PyTorch.<br/><br/>
 <code>C++20</code> <code>Autodiff</code> <code>BPE</code> <code>NEON</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/salimtagemouati/dar-lemlih-apiculture">🍯 Dar Lemlih</a></h3>
+<h3><a href="https://github.com/salimtagemouati/dar-lemlih-apiculture">Dar Lemlih</a></h3>
 Trilingual e-commerce platform (French, English, Arabic with RTL): Spring Boot 3 API with JWT auth, Next.js 14 storefront, Stripe Checkout, CI.<br/><br/>
 <code>Spring Boot</code> <code>Next.js</code> <code>MySQL</code> <code>Stripe</code>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/salimtagemouati/SPM-Distributed-MergeSort">⚡ Distributed MergeSort</a></h3>
-Out-of-core sorting for datasets larger than RAM in OpenMP, FastFlow and MPI+OpenMP, benchmarked on an HPC cluster. University of Pisa course project.<br/><br/>
+<h3><a href="https://github.com/salimtagemouati/SPM-Distributed-MergeSort">Distributed MergeSort</a></h3>
+Sorting with OpenMP, FastFlow and MPI+OpenMP, benchmarked on an HPC cluster. University of Pisa course project.<br/><br/>
 <code>C++</code> <code>MPI</code> <code>OpenMP</code> <code>FastFlow</code>
 </td>
 </tr>
@@ -148,7 +148,7 @@ Out-of-core sorting for datasets larger than RAM in OpenMP, FastFlow and MPI+Ope
 
 ---
 
-## 📈 Activity
+## Activity
 
 <div align="center">
 
